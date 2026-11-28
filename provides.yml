@@ -1,4 +1,3 @@
-icon: fa-screwdriver
 admin_pages:
     admin:
         view: firmware_admin

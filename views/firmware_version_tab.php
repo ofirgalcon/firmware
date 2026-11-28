@@ -1,15 +1,4 @@
-<div id="lister" style="font-size: large; float: right;">
-    <a href="/show/listing/firmware/firmware" title="List">
-        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
-    </a>
-</div>
-<div id="report_btn" style="font-size: large; float: right;">
-    <a href="/show/report/firmware/firmware_report" title="Report">
-        <i class="btn btn-default tab-btn fa fa-bar-chart-o"></i>
-    </a>
-</div>
-
-<h2><i class="fa fa-screwdriver"></i> <span>Firmware</span>  <button type="button" id="firmware-recheck" data-i18n="firmware.recheck" class="btn btn-default btn-xs"></button></h2>
+<h2><span>Firmware</span>  <button type="button" id="firmware-recheck" data-i18n="firmware.recheck" class="btn btn-default btn-xs"></button></h2>
 
 <div id="firmware-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 	<div id="firmware-view" class="row hide">
