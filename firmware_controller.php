@@ -24,11 +24,7 @@ class Firmware_controller extends Module_controller
 
     public function admin()
     {
-        if (! $this->authorized('global')) {
-            jsonError('You need to be admin', 403);
-        }
-
-        $obj = new View();
+$obj = new View();
         $obj->view('firmware_admin', [], $this->module_path.'/views/');
     }
 
@@ -103,12 +99,7 @@ class Firmware_controller extends Module_controller
     public function update_cached_firmware_data()
     {
         require_post();
-        if (! $this->authorized('global')) {
-            jsonView(['error' => 'Not authorized'], 403);
-            return;
-        }
-
-        $queryobj = new Firmware_model();
+$queryobj = new Firmware_model();
 
         // Get YAML from Eclectic Light Company (https://github.com/hoakleyelc/updates) GitHub repo
         $web_request = new Request();
@@ -216,12 +207,7 @@ class Firmware_controller extends Module_controller
      **/
     public function pull_all_firmware_data($incoming_serial = '')
     {
-        if (! $this->authorized('global')) {
-            jsonView(['error' => 'Not authorized'], 403);
-            return;
-        }
-
-        $incoming_serial = preg_replace('/[^A-Za-z0-9_\-]/', '', (string) $incoming_serial);
+$incoming_serial = preg_replace('/[^A-Za-z0-9_\-]/', '', (string) $incoming_serial);
 
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $raw_serials = $_POST['serials'] ?? [];
