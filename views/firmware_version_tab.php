@@ -45,9 +45,7 @@ $(document).on('appReady', function(e, lang) {
 
 	// Hide shell while loading; do not claim from-tab until a definitive result
 	// (so a transient fail can soft-? and let prefetch recover).
-	$('#firmware-cnt').empty().hide()
-		.removeClass('alert-success alert-warning alert-danger alert-info')
-		.removeAttr('data-mr-badge-pending data-mr-badge-from-tab');
+	$('#firmware-cnt').empty().hide();
 
 	$('#firmware-recheck').on('click', function(e) {
 		e.preventDefault();
@@ -70,10 +68,7 @@ $(document).on('appReady', function(e, lang) {
 		// Check if we have valid data
 		if(! data.machine_model){
 			$('#firmware-msg').text(i18n.t('no_data'));
-			$('#firmware-cnt').empty().hide()
-				.removeClass('alert-success alert-warning alert-danger alert-info')
-				.removeAttr('data-mr-badge-pending')
-				.attr('data-mr-badge-from-tab', '1');
+			$('#firmware-cnt').empty().hide();
 		} else {
 
 			// Hide
@@ -83,11 +78,7 @@ $(document).on('appReady', function(e, lang) {
 			// Add data
 			if (data.boot_rom_outdated == "1"){
 				$('#firmware-cnt').text("!")
-					.removeClass('alert-success alert-warning alert-danger alert-info')
-					.addClass('alert-danger')
-					.css('display', '')
-					.removeAttr('data-mr-badge-pending')
-					.attr('data-mr-badge-from-tab', '1');
+					.css('display', '');
 				$('#firmware-boot_rom_outdated').html(
 					'<span class="label label-danger">' + $('<div>').text(i18n.t('yes')).html() + '</span>'
 				);
@@ -98,11 +89,7 @@ $(document).on('appReady', function(e, lang) {
 			}
 			if (data.ibridge_outdated == "1"){
 				$('#firmware-cnt').text("!")
-					.removeClass('alert-success alert-warning alert-danger alert-info')
-					.addClass('alert-danger')
-					.css('display', '')
-					.removeAttr('data-mr-badge-pending')
-					.attr('data-mr-badge-from-tab', '1');
+					.css('display', '');
 				$('#firmware-ibridge_outdated').html(
 					'<span class="label label-danger">' + $('<div>').text(i18n.t('yes')).html() + '</span>'
 				);
@@ -140,9 +127,6 @@ $(document).on('appReady', function(e, lang) {
 		$('#firmware-msg').text(i18n.t('error.loading'));
 		$('#firmware-cnt')
 			.text('?')
-			.removeClass('alert-success alert-warning alert-danger alert-info')
-			.addClass('alert-warning')
-			.removeAttr('data-mr-badge-pending data-mr-badge-from-tab')
 			
 			.css('display', '');
 	});
