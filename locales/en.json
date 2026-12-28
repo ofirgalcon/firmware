@@ -14,10 +14,12 @@
     "boot_rom_version": "Boot ROM Version",
     "boot_rom_latest": "Latest Boot ROM Version",
     "boot_rom_outdated": "Boot ROM Outdated",
+    "boot_rom_outdated_tooltip": "Clients whose Boot ROM is older than the latest known version.",
     "hardware_model": "iBridge Model",
     "ibridge_version": "iBridge Version",
     "ibridge_latest": "Latest iBridge Version",
     "ibridge_outdated": "iBridge Outdated",
+    "ibridge_outdated_tooltip": "Clients whose iBridge is older than the latest known version.",
 
     "never": "Never",
     "local": "Local File",

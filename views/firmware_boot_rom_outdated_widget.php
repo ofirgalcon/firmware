@@ -1,6 +1,6 @@
 <div class="col-md-4">
     <div class="panel panel-default">
-        <div class="panel-heading" data-container="body" title="Shows firmware boot ROM outdated status across all clients. Displays a pie chart with the count of clients with outdated boot ROM firmware.">
+        <div class="panel-heading" data-container="body" data-i18n="[title]firmware.boot_rom_outdated_tooltip">
             <h3 class="panel-title"><i class="fa fa-frown-o"></i>
                 <span data-i18n="firmware.boot_rom_outdated"></span>
                 <list-link data-url="/show/listing/firmware/firmware"></list-link>

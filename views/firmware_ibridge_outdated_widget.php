@@ -1,6 +1,6 @@
 <div class="col-md-4">
     <div class="panel panel-default">
-        <div class="panel-heading" data-container="body" title="Shows firmware iBridge outdated status across all clients. Displays a pie chart with the count of clients with outdated iBridge firmware.">
+        <div class="panel-heading" data-container="body" data-i18n="[title]firmware.ibridge_outdated_tooltip">
             <h3 class="panel-title"><i class="fa fa-frown-o"></i>
                 <span data-i18n="firmware.ibridge_outdated"></span>
                 <list-link data-url="/show/listing/firmware/firmware"></list-link>

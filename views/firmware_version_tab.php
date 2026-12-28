@@ -79,24 +79,16 @@ $(document).on('appReady', function(e, lang) {
 			if (data.boot_rom_outdated == "1"){
 				$('#firmware-cnt').text("!")
 					.css('display', '');
-				$('#firmware-boot_rom_outdated').html(
-					'<span class="label label-danger">' + $('<div>').text(i18n.t('yes')).html() + '</span>'
-				);
+				$('#firmware-boot_rom_outdated').text(i18n.t('yes')).addClass('alert-danger');
 			} else {
-				$('#firmware-boot_rom_outdated').html(
-					'<span class="label label-success">' + $('<div>').text(i18n.t('no')).html() + '</span>'
-				);
+				$('#firmware-boot_rom_outdated').text(i18n.t('no'));
 			}
 			if (data.ibridge_outdated == "1"){
 				$('#firmware-cnt').text("!")
 					.css('display', '');
-				$('#firmware-ibridge_outdated').html(
-					'<span class="label label-danger">' + $('<div>').text(i18n.t('yes')).html() + '</span>'
-				);
+				$('#firmware-ibridge_outdated').text(i18n.t('yes')).addClass('alert-danger');
 			} else {
-				$('#firmware-ibridge_outdated').html(
-					'<span class="label label-success">' + $('<div>').text(i18n.t('no')).html() + '</span>'
-				);
+				$('#firmware-ibridge_outdated').text(i18n.t('no'));
 			}
 
 			$('#firmware-machine_model').text(data.machine_model);

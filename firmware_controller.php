@@ -99,7 +99,7 @@ $obj = new View();
     public function update_cached_firmware_data()
     {
         require_post();
-$queryobj = new Firmware_model();
+        $queryobj = new Firmware_model();
 
         // Get YAML from Eclectic Light Company (https://github.com/hoakleyelc/updates) GitHub repo
         $web_request = new Request();
@@ -121,7 +121,7 @@ $queryobj = new Firmware_model();
             // Get the rest of the firmware plists
             $macbook_pro_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/MacBookPro.plist', $options);
             $macbook_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/MacBook.plist', $options);
-            $macbook_air_result = (string) $web_request->get('https://raw.githubusercontent.com/tuxudo/updates/main/MacBookAir.plist', $options);
+            $macbook_air_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/MacBookAir.plist', $options);
             $mac_pro_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/MacPro.plist', $options);
             $mac_mini_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/Macmini.plist', $options);
             $imac_result = (string) $web_request->get('https://raw.githubusercontent.com/hoakleyelc/updates/master/iMac.plist', $options);
@@ -154,6 +154,7 @@ $queryobj = new Firmware_model();
                     }
                 } catch (Exception $e) {
                     // Error reading firmware plist from GitHub
+                    // print_r("Error reading firmware plist from GitHub");
                 }
             }
 
